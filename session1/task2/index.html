@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor Appointment Form</title>
+  </head>
+  <body style="font-family: Arial, sans-serif; margin: 30px">
+    <table width="100%" cellpadding="15">
+      <tr>
+        <!-- النصف الأيسر: صورة الدكتور -->
+        <td width="40%" align="center" valign="">
+          <img src="img/doctor.jpg" alt="Doctor" width="350" style="border-radius: 10px;" />
+        </td>
+
+        <!-- النصف الأيمن: الفورم -->
+        <td width="60%" valign="top">
+          <h1 align="center">Doctor Appointment Form</h1>
+          <hr color="red" size="2" />
+          <br />
+
+          <form>
+            <table cellpadding="8">
+              <tr>
+                <td><label for="date">Appointment Date</label></td>
+                <td><input type="date" id="date" required /></td>
+              </tr>
+
+              <tr>
+                <td><label for="time">Appointment Time</label></td>
+                <td><input type="time" id="time" required /></td>
+              </tr>
+
+              <tr>
+                <td>Name</td>
+                <td>
+                  <input type="text" placeholder="First" required />
+                  <input type="text" placeholder="Last" required />
+                </td>
+              </tr>
+
+              <tr>
+                <td>Gender</td>
+                <td>
+                  <input type="radio" name="gender" id="male" value="male" />
+                  <label for="male">Male</label>
+
+                  <input
+                    type="radio"
+                    name="gender"
+                    id="female"
+                    value="female"
+                    checked
+                  />
+                  <label for="female">Female</label>
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="phone">Phone</label></td>
+                <td>
+                  <input type="tel" id="phone" placeholder="####" required />
+                </td>
+              </tr>
+
+              <tr>
+                <td>Address</td>
+                <td>
+                  <input type="text" placeholder="city" />
+                  <input type="text" placeholder="state" />
+                </td>
+              </tr>
+
+              <tr>
+                <td valign="top"><label for="query">Your Query</label></td>
+                <td>
+                  <textarea id="query" rows="4" cols="42"></textarea>
+                </td>
+              </tr>
+
+              <tr>
+                <td valign="top">Appointment Type</td>
+                <td>
+                  Select which appointment type(s) you require<br />
+                  <input type="checkbox" id="c1" checked />
+                  <label for="c1">Cervix checkup</label><br />
+
+                  <input type="checkbox" id="c2" checked />
+                  <label for="c2">Heart checkup</label><br />
+
+                  <input type="checkbox" id="c3" />
+                  <label for="c3">Eye check-up</label><br />
+
+                  <input type="checkbox" id="c4" />
+                  <label for="c4">Hearing Test</label><br /><br />
+
+                  <button
+                    type="submit"
+                    style="
+                      background-color: #c91818;
+                      color: white;
+                      border: none;
+                      padding: 8px 24px;
+                      border-radius: 5px;
+                      cursor: pointer;
+                    "
+                  >
+                    Send
+                  </button>
+                </td>
+              </tr>
+            </table>
+          </form>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
